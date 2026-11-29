@@ -1,0 +1,6 @@
+{
+  "name": "Gokak Pattar Swati Jewellers – Gold & Silver Girvi Manager",
+  "description": "Production-grade jewellery shop management system for gold and silver Girvi pledges, customer accounts, simple interest tracking, repayments, advances, and financial reports.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
