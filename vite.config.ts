@@ -8,7 +8,7 @@ import { defineConfig } from 'vite';
 export default defineConfig(() => {
   return {
     // GitHub Pages repository path
-    base: '/Gokak-Pattar-Swati-Jewellers/',
+   base: '/Gokak-Pattar-Swati-Jewellers/',
 
     plugins: [
       react(),
